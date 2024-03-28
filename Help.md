@@ -8,4 +8,5 @@
 ### If it messes with your theme
 
 A user said installing pikeru changed his theme but this fixed it:
+
 `gsettings reset org.gnome.desktop.interface gtk-theme`
